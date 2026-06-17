@@ -1,6 +1,8 @@
 # What If Truth Couldn't Be Erased?  
 **Honest AI Provenance Infrastructure — Modular, Composable, and Built for Long-Term Adoption**
 
+This repository provides strategic framing for technical collaborators, infrastructure partners, and those working on verifiable AI systems.
+
 > We are in a decision window. AI systems are being deployed faster than the mechanisms that can make their outputs verifiable and accountable. This work focuses on foundational infrastructure that reduces real harm while creating the roles and expertise needed to sustain it over a long trajectory.
 
 ## The Infrastructure Gap Across Domains
