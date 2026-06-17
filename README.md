@@ -1,4 +1,4 @@
-# Honest-AI-Infastructure 
+# Honest-AI-Infrastructure 
 # What If Truth Couldn't Be Erased?  
 **Honest AI Provenance Infrastructure — Modular, Composable, and Built for Long-Term Adoption**
 
